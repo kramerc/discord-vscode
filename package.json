@@ -212,6 +212,11 @@
 						"type": "number",
 						"default": 0,
 						"description": "Time (in seconds) to clear the presence when idling. 0 (the default) means no clearing"
+					},
+					"discord.pipeId": {
+						"type": "number",
+						"default": 0,
+						"description": "The pipe ID to use for the IPC transport. Only set this if you know what it does."
 					}
 				}
 			}

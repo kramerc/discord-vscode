@@ -19,6 +19,7 @@ type WorkspaceExtensionConfiguration = WorkspaceConfiguration & {
 	lowerDetailsEditing: string;
 	lowerDetailsIdling: string;
 	lowerDetailsNoWorkspaceFound: string;
+	pipeId: number;
 	removeDetails: boolean;
 	removeLowerDetails: boolean;
 	removeRemoteRepository: boolean;
